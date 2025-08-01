@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aydin Sohrabi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="vendor/aos/aos.css" rel="stylesheet">
+    <link href="vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+</head>
+<body>
+ 
+    <audio id="myAudio" autoplay>
+        <source src="VISION (Slowed).m4a" type="audio/mpeg">
+        مرورگر شما از تگ صوتی پشتیبانی نمی‌کند.
+      </audio>
+    <div class="bg-animation">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+    <!-- Header Section -->
+    <header class="header sticky top-0 z-50 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-accent">
+                    <img id="profile-img" src="photo_2025-07-23_18-09-22.jpg" alt="Profile" class="w-full h-full object-cover">
+                </div>
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold">آیدین سهرابی</h1>
+                    <div class="text-sm text-gray-400 typing-text mr-2">
+                        <span>فرانت اند دولوپر</span>
+
+                    </div>
+                </div>
+            </div>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-reverse space-x-8">
+                    <li><a href="#about" class="nav-link active">درباره من </a></li>
+                    <li><a href="#skills" class="nav-link">مهارت های من </a></li>
+                    <li><a href="#portfolio" class="nav-link">نمونه کار ها</a></li>
+                    <li><a href="#contact" class="nav-link">ارتباط با من</a></li>
+                </ul>
+            </nav>
+            <button class="md:hidden text-2xl" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-gray-900 py-4" id="mobile-menu">
+            <ul class="flex flex-col items-center space-y-4 space-x-reverse">
+                <li><a href="#about" class="nav-link active">درباره من</a></li>
+                <li><a href="#skills" class="nav-link">مهارت های من</a></li>
+                <li><a href="#portfolio" class="nav-link">نمونه کار ها </a></li>
+                <li><a href="#contact" class="nav-link">ارتباط با من</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about" class="py-20 px-6">
+            <div class="container mx-auto max-w-6xl">
+                <h2 class="text-3xl font-bold mb-12 section-title">درباره من </h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center" dir="rtl">
+                    <div class="order-2 md:order-1">
+                        <p class="text-lg mb-6 leading-relaxed">
+                           سلام! من آیدین سهرابی هستم طراح و برنامه نویس وب با بیش از 4 سال سابقه کاری  و فعال در حوضه تکنولوژی و دانشجو رشته کامپیوتر
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-8">
+                            <div>
+                                <p class="text-accent font-semibold">نام:</p>
+                                <p>آیدین سهرابی</p>
+                            </div>
+                            <div>
+                                <p class="text-accent font-semibold">سن:</p>
+                                <p>19</p>
+                            </div>
+                            <div>
+                                <p class="text-accent font-semibold">شغل:</p>
+                                <p>فرانت اند دولوپر، دانشجو</p>
+                            </div>
+                            <div>
+                                <p class="text-accent font-semibold">محل کار:</p>
+                                <p>سبزوار، ایران</p>
+                            </div>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-accent text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition">دانلود رزومه </a>
+                            <a href="#contact" class="border border-accent text-accent px-6 py-3 rounded-md font-medium hover:bg-accent hover:bg-opacity-10 transition">ارتباط با من </a>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 flex justify-center">
+                        <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-accent">
+                            <img src="photo_2025-07-23_18-09-22.jpg" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 px-6 bg-gray-900">
+            <div class="container mx-auto max-w-6xl">
+                <h2 class="text-3xl font-bold mb-12 section-title">مهارت های من </h2>
+                <div class="grid md:grid-cols-2 gap-12" dir="rtl">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">مهارت های فنی </h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>HTML/CSS</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>JavaScript</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>React</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>Node.js</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">مهارت های فنی </h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>ارتباط</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>کار گروهی </span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>مدیریت پروژه</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span>خلاقیت</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 px-6">
+            <div class="container mx-auto max-w-6xl">
+                <h2 class="text-3xl font-bold mb-12 section-title">نمونه کار های من </h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Portfolio Item 1 -->
+                    <div class="portfolio-item rounded-lg overflow-hidden">
+                        <div class="h-48 overflow-hidden">
+                            <img src="img/سه-نکته-برای-راه-اندازی-یک-سایت-تجارت-الکترونیکی.png" alt="Project 1" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">وب سایت تجارت الکترونیک</h3>
+                            <p class="text-gray-400 mb-4">یک پلتفرم تجارت الکترونیک کاملاً واکنش‌گرا که با React و Node.js ساخته شده است.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">React</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">Node.js</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 2 -->
+                    <div class="portfolio-item rounded-lg overflow-hidden">
+                        <div class="h-48 overflow-hidden">
+                            <img src="img/portfilo-computer.jpg" alt="Project 2" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">وب سایت نمونه کارها</h3>
+                            <p class="text-gray-400 mb-4">یک وب‌سایت نمونه‌کار مینیمالیستی برای یک عکاس.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">HTML/CSS</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">GSAP</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 3 -->
+                    <div class="portfolio-item rounded-lg overflow-hidden">
+                        <div class="h-48 overflow-hidden">
+                            <img src="img/6dd5b41f-5965-4029-82c2-8cefddd38002.jpg" alt="Project 3" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">برنامه مدیریت وظایف</h3>
+                            <p class="text-gray-400 mb-4">یک برنامه بهره‌وری برای مدیریت وظایف و پروژه‌های روزانه.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">Nude.js</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 4 -->
+                    <div class="portfolio-item rounded-lg overflow-hidden">
+                        <div class="h-48 overflow-hidden">
+                            <img src="img/ee4b5a03-d725-4b2c-b294-cdfebf7a855f.webp" alt="Project 3" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">برنامه آب و هوا</h3>
+                            <p class="text-gray-400 mb-4">یک برنامه برای مشاهده آب و هوا.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">Nude.js</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">Flutter</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 5 -->
+                    <div class="portfolio-item rounded-lg overflow-hidden">
+                        <div class="h-48 overflow-hidden">
+                            <img src="img/طراحی-سایت-شخصی.jpg" alt="Project 3" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">وب سایت شخصی </h3>
+                            <p class="text-gray-400 mb-4">طراحی وب سایت شخصی با بهترین  دیزاین</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">HTML/CSS</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">TaillwindCSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 6 -->
+                    <div class="portfolio-item rounded-lg overflow-hidden">
+                        <div class="h-48 overflow-hidden">
+                            <img src="img/ketaba-banner900.png" alt="Project 3" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">برنامه مدیریت کتاب</h3>
+                            <p class="text-gray-400 mb-4">یک برنامه بهره‌وری برای مدیریت کتابخانه ها .</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">Vue.js</span>
+                                <span class="bg-gray-800 px-3 py-1 rounded-full text-sm">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 px-6 bg-gray-900">
+            <div class="container mx-auto max-w-6xl">
+                <h2 class="text-3xl font-bold mb-12 section-title">ارتباط با من </h2>
+                <div class="grid md:grid-cols-2 gap-12" dir="rtl">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">تماس بگیرید</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-accent text-xl mt-1">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium">آدرس</h4>
+                                    <p class="text-gray-400">سبزوار،خیابان چهل متری، ایران</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="text-accent text-xl mt-1">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium">ایمیل</h4>
+                                    <p class="text-gray-400">iwasaydin@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="text-accent text-xl mt-1">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium">شماره تماس</h4>
+                                    <p class="text-gray-400">+98 910 143 1421</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="font-medium mb-4">دنبال کردن من در شبکه های اجتماعی</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/users/Iwasaydin" class="text-2xl text-gray-400 hover:text-accent transition"><i class="fab fa-github"></i></a>
+                                &nbsp;
+                                &nbsp;
+                                <a href="www.t.me/RealAydin1" class="text-2xl text-gray-400 hover:text-accent transition"><i class="fab fa-telegram"></i></a>
+                                <a href="#" class="text-2xl text-gray-400 hover:text-accent transition"><i class="fab fa-twitter"></i></a>
+                                <a href="wwww.instagram.com/iwasaydin" class="text-2xl text-gray-400 hover:text-accent transition"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-6">ارسال پیام به من </h3>
+                        <form class="space-y-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <input type="text" placeholder="اسم شما" class="contact-input w-full px-4 py-3 rounded-md">
+                                </div>
+                                <div>
+                                    <input type="email" placeholder="ایمیل شما " class="contact-input w-full px-4 py-3 rounded-md">
+                                </div>
+                            </div>
+                            <div>
+                                <input type="text" placeholder="موضوع شما " class="contact-input w-full px-4 py-3 rounded-md">
+                            </div>
+                            <div>
+                                <textarea placeholder="پیام شما" rows="5" class="contact-input w-full px-4 py-3 rounded-md"></textarea>
+                            </div>
+                            <button type="submit" class="border border-accent text-accent px-6 py-3 rounded-md font-medium hover:bg-accent hover:bg-opacity-10 transition">ارسال پیام</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 bg-black">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 Aydin Sohrabi. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="vendor/aos/aos.js"></script>
+    <script src="vendor/swiper/swiper-bundle.min.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Update active nav link
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Update active nav link on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const scrollPosition = window.scrollY + 100;
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+
+        // Animate skill bars when they come into view
+        const skillBars = document.querySelectorAll('.skill-progress');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const width = entry.target.style.width;
+                    entry.target.style.width = '0';
+                    setTimeout(() => {
+                        entry.target.style.width = width;
+                    }, 100);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        skillBars.forEach(bar => {
+            observer.observe(bar);
+        });
+        //audio
+        window.addEventListener('load', () => {
+            const audio = document.getElementById("myAudio");
+        
+            audio.muted = true;
+            audio.play().then(() => {
+          
+              setTimeout(() => {
+                audio.muted = false;
+                audio.volume = 1;
+              }, 100);
+            }).catch((e) => {
+              console.log("پخش خودکار نشد:", e);
+              
+              let btn = document.createElement("button");
+              btn.innerText = "P";
+              btn.onclick = () => {
+                audio.play();
+                btn.remove();
+              };
+              document.body.appendChild(btn);
+            });
+          });
+    </script>
+</body>
+</html>
